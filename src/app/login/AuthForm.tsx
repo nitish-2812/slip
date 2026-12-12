@@ -57,7 +57,7 @@ export function AuthForm({ mode, demo }: { mode: "login" | "signup"; demo?: { em
 
       {demo && (
         <div className="mt-6 rounded-lg border-[1.5px] border-dashed border-ink/40 bg-paper p-4">
-          <div className="label">Reviewer demo account</div>
+          <div className="label">Try the demo account</div>
           <div className="mt-1 font-mono text-sm">
             {demo.email}
             <br />

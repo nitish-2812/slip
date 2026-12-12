@@ -1,4 +1,4 @@
-// Seeds a demo workspace on first boot so reviewers can log in immediately.
+// Seeds a demo workspace on first boot so anyone can try Slip immediately.
 import bcrypt from "bcryptjs";
 import { id, rawQuery } from "./db";
 import { canAutoApprove, evaluate } from "./rules";

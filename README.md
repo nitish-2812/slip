@@ -2,6 +2,8 @@
 
 **Your team's Claude reads the receipt. Slip does everything after.**
 
+[▶ Watch the demo (5 min)](https://www.loom.com/share/d674256403294882bcd6e409f240999a) · [Live app](https://slip-expenses.vercel.app) · [Connect to Claude](#connect-it-to-claude-about-1-minute)
+
 An employee drops a receipt photo into Claude and says "file this in Slip". Claude reads it and calls
 Slip's MCP connector. Slip checks the claim against the company's expense policy, puts it in front of a
 manager, keeps an audit trail and exports a clean CSV for finance.
@@ -18,18 +20,24 @@ customer's own Claude; Slip only stores, checks, routes and serves.
 
 ---
 
-## Try it (for reviewers)
+## Demo
 
-- **Live app:** `https://slip-expenses.vercel.app`
-- **Code:** https://github.com/nitish-2812/slip
-- **Test login:** `demo@slip.test` / `slip-demo-2026` (or click "Sign in as the demo company")
+[![Watch the Slip demo](https://img.shields.io/badge/%E2%96%B6%20Watch%20the%20demo-Loom-625DF5?style=for-the-badge)](https://www.loom.com/share/d674256403294882bcd6e409f240999a)
+
+A receipt photo goes into Claude, lands in Slip with a policy flag, gets corrected by a manager and approved,
+all in under two minutes.
+
+## Try it
+
+- **Live app:** https://slip-expenses.vercel.app
+- **Demo login:** `demo@slip.test` / `slip-demo-2026` (or click "Sign in as the demo company")
 - **MCP link (demo company):** `https://slip-expenses.vercel.app/api/mcp/northwind-demo-k7f3q9`
 
 ### Connect it to Claude (about 1 minute)
 
 1. Open **claude.ai → Settings → Connectors**.
 2. Click **Add custom connector**. Name it `Slip`, paste the MCP link above, and click **Add**. Leave the advanced settings empty; no login is needed because the key is in the link.
-3. Start a new chat, open the **tools menu** (the sliders icon), and make sure **Slip** is on.
+3. Start a new chat, open the **+** menu → **Connectors**, and make sure **Slip** is on.
 4. Attach a receipt photo and type:
    > File this receipt in Slip. It was a client lunch with Acme. I'm Arjun Mehta.
 5. Open the live app. The claim is already in the inbox, with any policy flags. Edit it and approve it.
