@@ -21,6 +21,7 @@ customer's own Claude; Slip only stores, checks, routes and serves.
 ## Try it (for reviewers)
 
 - **Live app:** `https://slip-expenses.vercel.app`
+- **Code:** https://github.com/nitish-2812/slip
 - **Test login:** `demo@slip.test` / `slip-demo-2026` (or click "Sign in as the demo company")
 - **MCP link (demo company):** `https://slip-expenses.vercel.app/api/mcp/northwind-demo-k7f3q9`
 
